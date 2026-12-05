@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Project data and models
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
