@@ -226,3 +226,8 @@ data/*
 !data/.gitkeep
 models/*
 !models/.gitkeep
+# Python generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
