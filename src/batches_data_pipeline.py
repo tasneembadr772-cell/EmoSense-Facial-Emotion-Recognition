@@ -1,6 +1,6 @@
 
 import numpy as np
-import tensorflow as tf
+import tensorflow as tf  # type: ignore[reportMissingModuleSource]
 
 from src.data_pipeline import load_image
 from src.data_augmentation import build_augmentation
@@ -23,11 +23,17 @@ def create_tf_dataset(
     if not paths:
         raise ValueError("Dataset is empty.")
 
+    if batch_size <= 0:
+        raise ValueError("batch_size must be positive.")
+
+    # Keep one RNG so a new iterator can receive a new
+    # reproducible shuffle order.
+    rng = np.random.default_rng(seed)
+
     def generator():
         indices = np.arange(len(paths))
 
         if shuffle:
-            rng = np.random.default_rng(seed)
             rng.shuffle(indices)
 
         for index in indices:
@@ -41,7 +47,10 @@ def create_tf_dataset(
                 shape=(224, 224, 3),
                 dtype=tf.float32,
             ),
-            tf.TensorSpec(shape=(), dtype=tf.int32),
+            tf.TensorSpec(
+                shape=(),
+                dtype=tf.int32,
+            ),
         ),
     )
 
@@ -51,13 +60,13 @@ def create_tf_dataset(
         augmentation = build_augmentation()
 
         dataset = dataset.map(
-            lambda images, labels: (
+            lambda images, batch_labels: (
                 augmentation(images, training=True),
-                labels,
+                batch_labels,
             ),
             num_parallel_calls=tf.data.AUTOTUNE,
         )
 
-    dataset = dataset.prefetch(1)
+    dataset = dataset.prefetch(tf.data.AUTOTUNE)
 
     return dataset

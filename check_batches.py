@@ -8,11 +8,12 @@ for name in ["train", "validation", "test"]:
     paths, labels = splits[name]
 
     dataset = create_tf_dataset(
-        paths,
-        labels,
-        batch_size=32,
-        shuffle=(name == "train"),
-    )
+    paths,
+    labels,
+    batch_size=32,
+    shuffle=(name == "train"),
+    augment=(name == "train"),
+)
 
     images, targets = next(iter(dataset))
 
