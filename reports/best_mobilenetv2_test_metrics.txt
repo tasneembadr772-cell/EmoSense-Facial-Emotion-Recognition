@@ -1,0 +1,33 @@
+MobileNetV2 - Test Results
+
+Model file: best_mobilenetv2.keras
+Test Loss: 1.4803
+Keras Test Accuracy: 0.4471
+Accuracy: 0.4471
+Macro F1-score: 0.3724
+Weighted F1-score: 0.4118
+
+Classification Report:
+              precision    recall  f1-score   support
+
+       anger     0.4286    0.2910    0.3467       134
+     disgust     0.4500    0.1364    0.2093        66
+        fear     0.4286    0.2118    0.2835        85
+   happiness     0.4462    0.8246    0.5790       211
+     sadness     0.4000    0.2321    0.2938       112
+    surprise     0.5227    0.5948    0.5565       116
+  neutrality     0.3810    0.3038    0.3380        79
+
+    accuracy                         0.4471       803
+   macro avg     0.4367    0.3707    0.3724       803
+weighted avg     0.4399    0.4471    0.4118       803
+
+
+Confusion Matrix (rows=true, columns=predicted):
+[[ 39   4   3  54   9  14  11]
+ [ 11   9   3  27  10   3   3]
+ [  5   0  18  25   1  27   9]
+ [ 10   3   2 174   6  10   6]
+ [ 12   4   3  55  26   3   9]
+ [  6   0  12  26   2  69   1]
+ [  8   0   1  29  11   6  24]]

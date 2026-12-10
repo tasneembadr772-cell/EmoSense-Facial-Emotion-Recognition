@@ -1,0 +1,33 @@
+CNN Learning Rate 0.0003 - Test Results
+
+Model file: best_custom_cnn_lr3e4.keras
+Test Loss: 1.7598
+Keras Test Accuracy: 0.3474
+Accuracy: 0.3474
+Macro F1-score: 0.2104
+Weighted F1-score: 0.2671
+
+Classification Report:
+              precision    recall  f1-score   support
+
+       anger     0.3478    0.0597    0.1019       134
+     disgust     0.0000    0.0000    0.0000        66
+        fear     0.6667    0.0235    0.0455        85
+   happiness     0.3969    0.6019    0.4783       211
+     sadness     0.2488    0.4732    0.3262       112
+    surprise     0.3697    0.7586    0.4972       116
+  neutrality     0.1667    0.0127    0.0235        79
+
+    accuracy                         0.3474       803
+   macro avg     0.3138    0.2757    0.2104       803
+weighted avg     0.3374    0.3474    0.2671       803
+
+
+Confusion Matrix (rows=true, columns=predicted):
+[[  8   0   1  56  45  24   0]
+ [  2   0   0  30  22  12   0]
+ [  5   0   2  14   8  56   0]
+ [  3   0   0 127  45  34   2]
+ [  3   0   0  36  53  17   3]
+ [  1   0   0  23   4  88   0]
+ [  1   0   0  34  36   7   1]]
