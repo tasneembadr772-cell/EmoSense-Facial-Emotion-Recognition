@@ -1,4 +1,4 @@
-# FaceSense-AI Dataset Report
+# EmoSense-AI Dataset Report
 
 ## Dataset Overview
 

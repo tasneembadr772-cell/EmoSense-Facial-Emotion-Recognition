@@ -1,0 +1,17 @@
+MobileNetV2 Validation Results
+
+Macro F1-score: 0.3438
+
+              precision    recall  f1-score   support
+
+       anger     0.3365    0.2632    0.2954       133
+     disgust     0.2857    0.0909    0.1379        66
+        fear     0.4200    0.2442    0.3088        86
+   happiness     0.4540    0.7725    0.5719       211
+     sadness     0.3065    0.1696    0.2184       112
+    surprise     0.4823    0.5862    0.5292       116
+  neutrality     0.3788    0.3165    0.3448        79
+
+    accuracy                         0.4197       803
+   macro avg     0.3805    0.3490    0.3438       803
+weighted avg     0.3932    0.4197    0.3844       803
