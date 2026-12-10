@@ -225,7 +225,7 @@ __marimo__/
 data/*
 !data/.gitkeep
 models/*
-!models/.gitkeep
+!models/*.keras
 # Python generated files
 __pycache__/
 *.py[cod]
