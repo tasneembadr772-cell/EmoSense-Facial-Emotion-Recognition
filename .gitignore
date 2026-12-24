@@ -231,3 +231,5 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+# Large models are shared via Drive
+models/*resnet50v2*.keras
