@@ -1,0 +1,22 @@
+Class-Weighted CNN - Clean Test Set
+Images: 717
+Accuracy: 0.3278
+Macro Precision: 0.3287
+Macro Recall: 0.3228
+Macro F1: 0.2911
+Weighted F1: 0.3050
+Loss: 1.6413
+
+              precision    recall  f1-score   support
+
+       anger     0.4667    0.1077    0.1750       130
+     disgust     0.2333    0.1111    0.1505        63
+        fear     0.2927    0.1714    0.2162        70
+   happiness     0.4110    0.3333    0.3681       180
+     sadness     0.2465    0.3500    0.2893       100
+    surprise     0.4606    0.7835    0.5802        97
+  neutrality     0.1902    0.4026    0.2583        77
+
+    accuracy                         0.3278       717
+   macro avg     0.3287    0.3228    0.2911       717
+weighted avg     0.3540    0.3278    0.3050       717

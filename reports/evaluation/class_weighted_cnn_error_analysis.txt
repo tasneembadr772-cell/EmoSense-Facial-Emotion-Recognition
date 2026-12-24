@@ -1,0 +1,14 @@
+Error analysis for Class-Weighted CNN
+Misclassified clean-test images: 482 / 717
+
+Most frequent confusion pairs:
+47: happiness predicted as neutrality
+39: happiness predicted as sadness
+38: fear predicted as surprise
+35: sadness predicted as neutrality
+31: anger predicted as happiness
+28: anger predicted as sadness
+25: anger predicted as neutrality
+22: neutrality predicted as sadness
+19: disgust predicted as neutrality
+19: anger predicted as surprise

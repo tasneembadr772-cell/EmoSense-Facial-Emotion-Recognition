@@ -1,0 +1,14 @@
+Error analysis for ResNet50V2 Class-Weighted
+Misclassified clean-test images: 215 / 717
+
+Most frequent confusion pairs:
+21: sadness predicted as neutrality
+16: happiness predicted as neutrality
+13: surprise predicted as fear
+13: fear predicted as surprise
+12: anger predicted as neutrality
+11: sadness predicted as happiness
+11: sadness predicted as anger
+10: anger predicted as disgust
+9: happiness predicted as surprise
+8: sadness predicted as disgust
