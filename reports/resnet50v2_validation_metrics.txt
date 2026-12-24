@@ -1,0 +1,19 @@
+ResNet50V2 Validation Results
+
+Run name: resnet50v2
+Head LR: 0.001 | Fine-tune LR: 1e-05 | Class weights: False
+Macro F1-score: 0.5232
+
+              precision    recall  f1-score   support
+
+       anger     0.5426    0.5263    0.5344       133
+     disgust     0.4242    0.2121    0.2828        66
+        fear     0.5147    0.4070    0.4545        86
+   happiness     0.7057    0.8863    0.7857       211
+     sadness     0.4731    0.3929    0.4293       112
+    surprise     0.5912    0.6983    0.6403       116
+  neutrality     0.5385    0.5316    0.5350        79
+
+    accuracy                         0.5890       803
+   macro avg     0.5414    0.5221    0.5232       803
+weighted avg     0.5697    0.5890    0.5719       803
