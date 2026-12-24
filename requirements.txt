@@ -3,3 +3,4 @@ numpy==2.5.3
 scikit-learn==1.9.1
 pillow==12.3.0
 matplotlib==3.11.2
+opencv-contrib-python==5.1.0.95

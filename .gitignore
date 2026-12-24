@@ -233,3 +233,5 @@ __pycache__/
 venv/
 # Large models are shared via Drive
 models/*resnet50v2*.keras
+# YuNet face detection model
+!models/face_detection_yunet_2026may.onnx
