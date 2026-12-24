@@ -23,6 +23,7 @@ MODELS = {
     "Class-Weighted CNN": "best_custom_cnn_weighted.keras",
     "CNN Learning Rate 0.0003": "best_custom_cnn_lr3e4.keras",
     "MobileNetV2": "best_mobilenetv2.keras",
+    "ResNet50V2 Class-Weighted": "best_resnet50v2_weighted.keras",
 }
 
 
