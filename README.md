@@ -64,7 +64,7 @@ See `src/DATA_PIPELINE_GUIDE.md`.
 - Haneen Mohamed 
 - Tasneen Yasser
 - Basmala Essam
-- Ragdaa Ayman
+- Raghdaa Ayman
 - Ayat Nassar
 - Mariem Atef
 - Naira Shreif 
