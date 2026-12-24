@@ -1,0 +1,20 @@
+Residual CNN - Test Results
+========================================
+accuracy: 0.2889
+loss: 1.9134
+macro_f1: 0.1626
+weighted_f1: 0.2132
+
+              precision    recall  f1-score   support
+
+       anger     0.3077    0.0597    0.1000       134
+     disgust     0.0000    0.0000    0.0000        66
+        fear     0.0000    0.0000    0.0000        85
+   happiness     0.3033    0.6066    0.4044       211
+     sadness     0.3214    0.2411    0.2755       112
+    surprise     0.2565    0.5948    0.3584       116
+  neutrality     0.0000    0.0000    0.0000        79
+
+    accuracy                         0.2889       803
+   macro avg     0.1698    0.2146    0.1626       803
+weighted avg     0.2129    0.2889    0.2132       803

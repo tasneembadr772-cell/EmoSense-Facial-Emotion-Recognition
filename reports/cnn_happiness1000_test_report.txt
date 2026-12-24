@@ -1,0 +1,19 @@
+Happiness-1000 Experiment
+Test loss: 1.6420
+Test accuracy: 0.3761
+Test macro F1: 0.2672
+Test weighted F1: 0.3259
+
+              precision    recall  f1-score   support
+
+       anger       0.34      0.28      0.31       134
+     disgust       0.00      0.00      0.00        66
+        fear       0.12      0.01      0.02        85
+   happiness       0.43      0.59      0.49       211
+     sadness       0.25      0.37      0.30       112
+    surprise       0.48      0.77      0.59       116
+  neutrality       0.21      0.13      0.16        79
+
+    accuracy                           0.38       803
+   macro avg       0.26      0.31      0.27       803
+weighted avg       0.31      0.38      0.33       803
