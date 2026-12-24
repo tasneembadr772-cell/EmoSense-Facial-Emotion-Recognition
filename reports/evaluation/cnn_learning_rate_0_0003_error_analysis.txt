@@ -1,0 +1,14 @@
+Error analysis for CNN Learning Rate 0.0003
+Misclassified clean-test images: 473 / 717
+
+Most frequent confusion pairs:
+54: anger predicted as happiness
+46: fear predicted as surprise
+44: anger predicted as sadness
+42: happiness predicted as sadness
+35: neutrality predicted as sadness
+33: neutrality predicted as happiness
+30: sadness predicted as happiness
+28: disgust predicted as happiness
+27: happiness predicted as surprise
+23: anger predicted as surprise

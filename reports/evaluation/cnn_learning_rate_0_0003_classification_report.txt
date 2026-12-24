@@ -1,0 +1,22 @@
+CNN Learning Rate 0.0003 - Clean Test Set
+Images: 717
+Accuracy: 0.3403
+Macro Precision: 0.3191
+Macro Recall: 0.2836
+Macro F1: 0.2123
+Weighted F1: 0.2580
+Loss: 1.7313
+
+              precision    recall  f1-score   support
+
+       anger     0.4000    0.0615    0.1067       130
+     disgust     0.0000    0.0000    0.0000        63
+        fear     0.6667    0.0286    0.0548        70
+   happiness     0.3786    0.5889    0.4609       180
+     sadness     0.2512    0.5100    0.3366       100
+    surprise     0.3707    0.7835    0.5033        97
+  neutrality     0.1667    0.0130    0.0241        77
+
+    accuracy                         0.3403       717
+   macro avg     0.3191    0.2836    0.2123       717
+weighted avg     0.3357    0.3403    0.2580       717

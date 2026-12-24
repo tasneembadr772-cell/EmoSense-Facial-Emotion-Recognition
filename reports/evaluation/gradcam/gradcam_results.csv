@@ -1,0 +1,36 @@
+model,image,true_emotion,predicted_emotion,confidence
+Baseline CNN,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\31049558135_aba6aa9495_n_face.png,anger,sadness,0.389484
+Baseline CNN,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231251.647_face.png,disgust,happiness,0.277593
+Baseline CNN,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images (19)_face.png,fear,happiness,0.358678
+Baseline CNN,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193914.018_face.png,happiness,happiness,0.372424
+Baseline CNN,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T194947.821_face.png,sadness,sadness,0.326299
+Baseline CNN,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203334.344_face.png,surprise,sadness,0.238466
+Baseline CNN,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002433.507_face.png,neutrality,happiness,0.551548
+Class-Weighted CNN,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\31049558135_aba6aa9495_n_face.png,anger,anger,0.344997
+Class-Weighted CNN,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231251.647_face.png,disgust,disgust,0.277178
+Class-Weighted CNN,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images (19)_face.png,fear,disgust,0.274047
+Class-Weighted CNN,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193914.018_face.png,happiness,anger,0.209119
+Class-Weighted CNN,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T194947.821_face.png,sadness,sadness,0.310677
+Class-Weighted CNN,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203334.344_face.png,surprise,surprise,0.219131
+Class-Weighted CNN,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002433.507_face.png,neutrality,happiness,0.282827
+CNN Learning Rate 0.0003,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\31049558135_aba6aa9495_n_face.png,anger,sadness,0.597003
+CNN Learning Rate 0.0003,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231251.647_face.png,disgust,happiness,0.263607
+CNN Learning Rate 0.0003,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images (19)_face.png,fear,happiness,0.316579
+CNN Learning Rate 0.0003,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193914.018_face.png,happiness,happiness,0.314908
+CNN Learning Rate 0.0003,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T194947.821_face.png,sadness,sadness,0.292874
+CNN Learning Rate 0.0003,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203334.344_face.png,surprise,surprise,0.213502
+CNN Learning Rate 0.0003,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002433.507_face.png,neutrality,happiness,0.438203
+MobileNetV2,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\31049558135_aba6aa9495_n_face.png,anger,surprise,0.461748
+MobileNetV2,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231251.647_face.png,disgust,anger,0.360185
+MobileNetV2,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images (19)_face.png,fear,anger,0.438101
+MobileNetV2,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193914.018_face.png,happiness,happiness,0.517835
+MobileNetV2,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T194947.821_face.png,sadness,disgust,0.460203
+MobileNetV2,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203334.344_face.png,surprise,happiness,0.320114
+MobileNetV2,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002433.507_face.png,neutrality,happiness,0.660391
+ResNet50V2 Class-Weighted,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\31049558135_aba6aa9495_n_face.png,anger,neutrality,0.774389
+ResNet50V2 Class-Weighted,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231251.647_face.png,disgust,disgust,0.602347
+ResNet50V2 Class-Weighted,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images (19)_face.png,fear,happiness,0.806125
+ResNet50V2 Class-Weighted,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193914.018_face.png,happiness,happiness,0.782257
+ResNet50V2 Class-Weighted,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T194947.821_face.png,sadness,sadness,0.777544
+ResNet50V2 Class-Weighted,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203334.344_face.png,surprise,neutrality,0.286178
+ResNet50V2 Class-Weighted,C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002433.507_face.png,neutrality,happiness,0.803370

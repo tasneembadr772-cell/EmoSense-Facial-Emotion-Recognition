@@ -1,0 +1,14 @@
+Error analysis for MobileNetV2
+Misclassified clean-test images: 402 / 717
+
+Most frequent confusion pairs:
+51: anger predicted as happiness
+48: sadness predicted as happiness
+28: neutrality predicted as happiness
+27: disgust predicted as happiness
+24: fear predicted as surprise
+22: surprise predicted as happiness
+19: fear predicted as happiness
+14: anger predicted as surprise
+11: neutrality predicted as sadness
+11: anger predicted as neutrality

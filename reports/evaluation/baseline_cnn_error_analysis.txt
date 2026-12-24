@@ -1,0 +1,14 @@
+Error analysis for Baseline CNN
+Misclassified clean-test images: 485 / 717
+
+Most frequent confusion pairs:
+82: anger predicted as happiness
+46: disgust predicted as happiness
+45: neutrality predicted as happiness
+40: sadness predicted as happiness
+40: happiness predicted as sadness
+33: surprise predicted as happiness
+32: anger predicted as sadness
+30: fear predicted as surprise
+26: neutrality predicted as sadness
+21: fear predicted as happiness
