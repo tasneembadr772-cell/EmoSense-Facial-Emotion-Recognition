@@ -1,6 +1,6 @@
 
 import numpy as np
-import tensorflow as tf  # type: ignore[reportMissingModuleSource]
+import tensorflow as tf
 
 from src.data_pipeline import load_image
 from src.data_augmentation import build_augmentation
@@ -14,7 +14,7 @@ def create_tf_dataset(
     seed=42,
     augment=False,
 ):
-    paths = list(paths)
+    paths = [str(path) for path in paths]
     labels = np.asarray(labels, dtype=np.int32)
 
     if len(paths) != len(labels):
@@ -26,32 +26,43 @@ def create_tf_dataset(
     if batch_size <= 0:
         raise ValueError("batch_size must be positive.")
 
-    # Keep one RNG so a new iterator can receive a new
-    # reproducible shuffle order.
-    rng = np.random.default_rng(seed)
+    # Build a TensorFlow dataset from paths and labels.
+    dataset = tf.data.Dataset.from_tensor_slices(
+        (np.asarray(paths, dtype=str), labels)
+    )
 
-    def generator():
-        indices = np.arange(len(paths))
+    if shuffle:
+        dataset = dataset.shuffle(
+            buffer_size=len(paths),
+            seed=seed,
+            reshuffle_each_iteration=True,
+        )
 
-        if shuffle:
-            rng.shuffle(indices)
+    # Load images in parallel.
+    def load_image_tf(path, label):
+        def load_image_numpy(path_value):
+            if hasattr(path_value, "item"):
+                path_value = path_value.item()
 
-        for index in indices:
-            image = load_image(paths[index])
-            yield image, labels[index]
+            if isinstance(path_value, bytes):
+                path_value = path_value.decode("utf-8")
 
-    dataset = tf.data.Dataset.from_generator(
-        generator,
-        output_signature=(
-            tf.TensorSpec(
-                shape=(224, 224, 3),
-                dtype=tf.float32,
-            ),
-            tf.TensorSpec(
-                shape=(),
-                dtype=tf.int32,
-            ),
-        ),
+            return load_image(path_value)
+
+        image = tf.numpy_function(
+            func=load_image_numpy,
+            inp=[path],
+            Tout=tf.float32,
+        )
+
+        image.set_shape((224, 224, 3))
+        label.set_shape(())
+
+        return image, label
+
+    dataset = dataset.map(
+        load_image_tf,
+        num_parallel_calls=tf.data.AUTOTUNE,
     )
 
     dataset = dataset.batch(batch_size)

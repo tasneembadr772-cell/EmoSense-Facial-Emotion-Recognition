@@ -20,7 +20,7 @@ total = len(paths)
 
 plt.figure(figsize=(10, 6))
 bars = plt.bar(class_counts.keys(), class_counts.values())
-plt.title("FaceSense-AI: Dataset Class Distribution")
+plt.title("EmoSense: Dataset Class Distribution")
 plt.xlabel("Emotion Class")
 plt.ylabel("Number of Images")
 plt.xticks(rotation=25, ha="right")
@@ -40,7 +40,7 @@ plt.savefig(chart_path, dpi=200, bbox_inches="tight")
 plt.close()
 
 lines = [
-    "# FaceSense-AI Dataset Report",
+    "# EmoSense Dataset Report",
     "",
     "## Dataset Overview",
     "",
