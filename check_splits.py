@@ -3,7 +3,9 @@ from collections import defaultdict
 
 from src.data_pipeline import split_dataset
 
-splits = split_dataset()
+import sys
+
+splits = split_dataset(clean="--clean" in sys.argv)
 
 train_paths, _ = splits["train"]
 val_paths, _ = splits["validation"]
