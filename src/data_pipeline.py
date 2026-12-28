@@ -25,10 +25,31 @@ CLASS_TO_LABEL = {
     class_name: index
     for index, class_name in enumerate(CLASS_NAMES)
 }
+EXCLUDED_CSV = PROJECT_ROOT / "reports" / "excluded_images.csv"
 
 
-def collect_image_paths():
+def load_excluded_paths(csv_path=EXCLUDED_CSV):
+    """Read the list of images to exclude (duplicates and conflicting labels)."""
+    if not csv_path.is_file():
+        raise FileNotFoundError(
+            f"Missing {csv_path}. Run: python -m src.build_clean_list"
+        )
+
+    excluded = set()
+    with open(csv_path, encoding="utf-8") as file:
+        next(file)  # header
+        for line in file:
+            line = line.strip()
+            if line:
+                relative_path = line.rsplit(",", 1)[0]
+                excluded.add((PROJECT_ROOT / relative_path).resolve())
+
+    return excluded
+
+def collect_image_paths(exclude_listed=False):
     """Collect image paths and integer labels from the seven classes."""
+    excluded = load_excluded_paths() if exclude_listed else set()
+
     image_paths = []
     labels = []
 
@@ -45,6 +66,7 @@ def collect_image_paths():
             for path in class_dir.iterdir()
             if path.is_file()
             and path.suffix.lower() in {".png", ".jpg", ".jpeg"}
+            and path.resolve() not in excluded
         )
 
         if not files:
@@ -56,11 +78,9 @@ def collect_image_paths():
         labels.extend([CLASS_TO_LABEL[class_name]] * len(files))
 
     return image_paths, np.asarray(labels, dtype=np.int64)
-
-
-def split_dataset(test_size=0.15, val_size=0.15, random_state=42):
+def split_dataset(test_size=0.15, val_size=0.15, random_state=42, clean=False):
     """Create reproducible stratified train/validation/test splits."""
-    paths, labels = collect_image_paths()
+    paths, labels = collect_image_paths(exclude_listed=clean)
     indices = np.arange(len(paths))
 
     train_val_idx, test_idx = train_test_split(

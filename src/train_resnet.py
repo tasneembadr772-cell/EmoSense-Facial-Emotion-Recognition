@@ -29,16 +29,42 @@ BATCH_SIZE = 16
 SEED = 42
 
 
+def build_strong_augmentation():
+    """Stronger augmentation (used only with --strong-aug).
+
+    Runs inside the model on images in [0, 1], and is active only
+    during training.
+    """
+    return tf.keras.Sequential(
+        [
+            tf.keras.layers.RandomFlip(mode="horizontal"),
+            tf.keras.layers.RandomRotation(factor=0.10),
+            tf.keras.layers.RandomZoom(height_factor=0.15, width_factor=0.15),
+            tf.keras.layers.RandomTranslation(
+                height_factor=0.10, width_factor=0.10
+            ),
+            tf.keras.layers.RandomContrast(factor=0.20),
+        ],
+        name="strong_data_augmentation",
+    )
+
+
 def parse_args():
     parser = argparse.ArgumentParser(
         description="Train ResNet50V2 with transfer learning + fine-tuning."
     )
     parser.add_argument("--head-epochs", type=int, default=10)
     parser.add_argument("--finetune-epochs", type=int, default=15)
+    parser.add_argument("--clean-split", action="store_true",
+                        help="Exclude duplicate and conflicting-label images.")
     parser.add_argument("--head-lr", type=float, default=1e-3)
     parser.add_argument("--finetune-lr", type=float, default=1e-5)
     parser.add_argument("--fine-tune-from", default=DEFAULT_FINE_TUNE_FROM)
     parser.add_argument("--dropout", type=float, default=0.3)
+    parser.add_argument("--label-smoothing", type=float, default=0.0,
+                        help="Label smoothing factor (0 disables it).")
+    parser.add_argument("--strong-aug", action="store_true",
+                        help="Use stronger augmentation inside the model.")
     parser.add_argument("--class-weights", action="store_true")
     parser.add_argument("--tag", default="resnet50v2")
     parser.add_argument("--weights", default="imagenet",
@@ -48,10 +74,18 @@ def parse_args():
 
 
 def run_phase(model, name, epochs, learning_rate, train_ds, val_ds,
-              model_path, class_weight, initial_best):
+              model_path, class_weight, initial_best, label_smoothing=0.0):
+    if label_smoothing > 0:
+        # Labels are one-hot in this mode (see main()).
+        loss = tf.keras.losses.CategoricalCrossentropy(
+            label_smoothing=label_smoothing
+        )
+    else:
+        loss = "sparse_categorical_crossentropy"
+
     model.compile(
         optimizer=tf.keras.optimizers.Adam(learning_rate=learning_rate),
-        loss="sparse_categorical_crossentropy",
+        loss=loss,
         metrics=["accuracy"],
     )
 
@@ -154,7 +188,10 @@ def main():
     metrics_path = REPORT_DIR / f"{args.tag}_validation_metrics.txt"
 
     print("Loading dataset splits...")
-    splits = split_dataset(test_size=0.15, val_size=0.15, random_state=SEED)
+    splits = split_dataset(
+        test_size=0.15, val_size=0.15, random_state=SEED,
+        clean=args.clean_split,
+    )
     train_paths, train_labels = splits["train"]
     val_paths, val_labels = splits["validation"]
 
@@ -175,6 +212,17 @@ def main():
                                batch_size=BATCH_SIZE, shuffle=False,
                                augment=False)
 
+    if args.label_smoothing > 0:
+        # CategoricalCrossentropy needs one-hot labels. Class weights and
+        # the validation report below still use the integer labels.
+        num_classes = len(CLASS_NAMES)
+
+        def to_one_hot(images, labels):
+            return images, tf.one_hot(labels, num_classes)
+
+        train_ds = train_ds.map(to_one_hot)
+        val_ds = val_ds.map(to_one_hot)
+
     class_weight = None
     if args.class_weights:
         classes = np.arange(len(CLASS_NAMES))
@@ -185,12 +233,15 @@ def main():
         print("Class weights:", class_weight)
 
     print("Building ResNet50V2...")
+    augmentation = (
+        build_strong_augmentation() if args.strong_aug else build_augmentation()
+    )
     model, base_model = build_resnet_model(
         input_shape=(*IMAGE_SIZE, 3),
         num_classes=len(CLASS_NAMES),
         weights=None if args.weights == "none" else "imagenet",
         dropout_rate=args.dropout,
-        augmentation=build_augmentation(),
+        augmentation=augmentation,
     )
     model.summary()
 
@@ -201,6 +252,7 @@ def main():
         model, "Phase 1 - transfer learning (frozen base)",
         args.head_epochs, args.head_lr, train_ds, val_ds,
         model_path, class_weight, initial_best=None,
+        label_smoothing=args.label_smoothing,
     )
     phases.append(("transfer", history))
 
@@ -212,6 +264,7 @@ def main():
             model, "Phase 2 - fine-tuning",
             args.finetune_epochs, args.finetune_lr, train_ds, val_ds,
             model_path, class_weight, initial_best=best,
+            label_smoothing=args.label_smoothing,
         )
         phases.append(("fine_tune", history))
 
@@ -235,6 +288,10 @@ def main():
         file.write(f"Run name: {args.tag}\n")
         file.write(f"Head LR: {args.head_lr} | Fine-tune LR: {args.finetune_lr}"
                    f" | Class weights: {args.class_weights}\n")
+        file.write(f"Dropout: {args.dropout} | Fine-tune from: "
+                   f"{args.fine_tune_from} | Label smoothing: "
+                   f"{args.label_smoothing} | Strong augmentation: "
+                   f"{args.strong_aug} | Clean split: {args.clean_split}\n")
         file.write(f"Macro F1-score: {macro_f1:.4f}\n\n")
         file.write(report)
 
