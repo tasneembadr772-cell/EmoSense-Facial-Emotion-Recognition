@@ -1,0 +1,28 @@
+ResNet50V2 (class-weighted, clean split) - Test Results
+
+Test images: 758
+Accuracy: 0.5818
+Macro F1: 0.5416
+
+              precision    recall  f1-score   support
+
+       anger     0.4381    0.6589    0.5263       129
+     disgust     0.4783    0.3438    0.4000        64
+        fear     0.5373    0.4675    0.5000        77
+   happiness     0.8216    0.7677    0.7937       198
+     sadness     0.4494    0.3738    0.4082       107
+    surprise     0.6633    0.6190    0.6404       105
+  neutrality     0.5190    0.5256    0.5223        78
+
+    accuracy                         0.5818       758
+   macro avg     0.5581    0.5366    0.5416       758
+weighted avg     0.5929    0.5818    0.5815       758
+
+Confusion Matrix (rows=true, columns=predicted):
+[[ 85   9   0   8   8   6  13]
+ [ 16  22   7   3  11   1   4]
+ [ 13   1  36   3   7  15   2]
+ [ 20   3   1 152   5   9   8]
+ [ 36   9   5   9  40   0   8]
+ [  9   1  18   7   2  65   3]
+ [ 15   1   0   3  16   2  41]]
