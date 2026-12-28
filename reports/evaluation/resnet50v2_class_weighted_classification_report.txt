@@ -1,0 +1,22 @@
+ResNet50V2 Class-Weighted - Clean Test Set
+Images: 717
+Accuracy: 0.7001
+Macro Precision: 0.6858
+Macro Recall: 0.6942
+Macro F1: 0.6790
+Weighted F1: 0.7002
+Loss: 0.8648
+
+              precision    recall  f1-score   support
+
+       anger     0.7419    0.7077    0.7244       130
+     disgust     0.5974    0.7302    0.6571        63
+        fear     0.6282    0.7000    0.6622        70
+   happiness     0.8537    0.7778    0.8140       180
+     sadness     0.7414    0.4300    0.5443       100
+    surprise     0.7426    0.7732    0.7576        97
+  neutrality     0.4957    0.7403    0.5938        77
+
+    accuracy                         0.7001       717
+   macro avg     0.6858    0.6942    0.6790       717
+weighted avg     0.7197    0.7001    0.7002       717

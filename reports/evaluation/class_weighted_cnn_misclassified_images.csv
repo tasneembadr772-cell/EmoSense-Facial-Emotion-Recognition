@@ -1,0 +1,483 @@
+image_path,true_label,predicted_label,confidence
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193914.018_face.png",happiness,anger,0.209119
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T005638.775_face.png",happiness,surprise,0.232976
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203408.198_face.png",surprise,happiness,0.205926
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193416.140_face.png",happiness,sadness,0.178394
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T181753.116_face.png",happiness,disgust,0.225904
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194311.081_face.png",happiness,fear,0.393335
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004046.969_face.png",anger,surprise,0.349480
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002433.507_face.png",neutrality,happiness,0.282827
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004717.820_face.png",anger,disgust,0.274124
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images (19)_face.png",fear,disgust,0.274047
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\Z (3)_face.png",happiness,disgust,0.158565
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192157.401_face.png",happiness,sadness,0.231104
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T184521.700_face.png",fear,happiness,0.267233
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005911.352_face.png",anger,sadness,0.278601
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T004645.069_face.png",happiness,neutrality,0.257346
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T002944.425_face.png",sadness,neutrality,0.367959
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T185650.372_face.png",fear,surprise,0.639239
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195231.221_face.png",sadness,happiness,0.251600
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T190320.544_face.png",fear,surprise,0.350352
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005327.518_face.png",anger,neutrality,0.280800
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T200709.928_face.png",happiness,neutrality,0.307014
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T000239.472_face.png",disgust,neutrality,0.327191
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193932.817_face.png",happiness,fear,0.445670
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T183151.927_face.png",happiness,sadness,0.360290
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004138.020_face.png",anger,surprise,0.537844
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203334.503_face.png",surprise,fear,0.264192
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T001310.006_face.png",anger,neutrality,0.230829
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003720.520_face.png",anger,happiness,0.249850
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T004410.906_face.png",happiness,neutrality,0.358755
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004155.089_face.png",anger,fear,0.328390
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195203.409_face.png",sadness,neutrality,0.322489
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192012.714_face.png",happiness,neutrality,0.293738
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005747.801_face.png",anger,happiness,0.344359
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T181623.063_face.png",happiness,sadness,0.445220
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004435.294_face.png",anger,happiness,0.243515
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T190208.775_face.png",fear,surprise,0.299969
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images (16)_face.png",neutrality,happiness,0.261322
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193236.113_face.png",happiness,sadness,0.651749
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\40058983984_be6de32e4e_n_face.png",sadness,neutrality,0.251594
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T000232.413_face.png",disgust,neutrality,0.328612
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T184219.041_face.png",neutrality,sadness,0.252418
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194606.786_face.png",happiness,disgust,0.361316
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images (37)_face.png",anger,happiness,0.325695
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005744.262_face.png",anger,happiness,0.287348
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T005941.267_face.png",happiness,sadness,0.325648
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192220.594_face.png",happiness,surprise,0.245844
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T004613.736_face.png",happiness,neutrality,0.322566
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T185357.466_face.png",fear,surprise,0.428009
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T004744.910_face - Copy.png",happiness,neutrality,0.386144
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004124.419_face.png",anger,happiness,0.207854
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images (59)_face.png",sadness,fear,0.233080
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004043.588_face.png",anger,happiness,0.200090
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\49670561598_5a54691100_n_face.png",neutrality,happiness,0.338567
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192228.997_face.png",happiness,sadness,0.379791
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T010001.411_face.png",anger,disgust,0.233777
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\9k_ (1)_face.png",anger,happiness,0.215858
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T010025.815_face.png",happiness,neutrality,0.263287
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200010.420_face.png",sadness,happiness,0.320701
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T004534.759_face.png",happiness,sadness,0.271212
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194355.054_face.png",happiness,sadness,0.238401
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images (42)_face.png",disgust,happiness,0.197124
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T000158.279_face.png",disgust,neutrality,0.394147
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002345.157_face.png",neutrality,happiness,0.245748
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194013.208_face.png",happiness,surprise,0.529256
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\Z (4)_face.png",anger,sadness,0.221429
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T002044.365_face.png",anger,sadness,0.328338
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193843.800_face.png",happiness,surprise,0.273468
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T202559.938_face.png",surprise,happiness,0.275354
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T202615.265_face.png",neutrality,happiness,0.237838
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200444.100_face.png",sadness,neutrality,0.388995
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T001335.476_face.png",disgust,surprise,0.200375
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002849.705_face.png",neutrality,sadness,0.293339
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193402.754_face.png",happiness,sadness,0.292005
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195102.787_face.png",sadness,disgust,0.281489
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004717.427_face.png",anger,surprise,0.528631
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T185805.996_face.png",fear,surprise,0.292843
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194531.429_face.png",happiness,sadness,0.307827
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\29972476913_0d39f4f7e1_n_face.png",happiness,sadness,0.216784
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005559.685_face.png",anger,fear,0.462752
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T002123.283_face.png",sadness,anger,0.333006
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195228.005_face.png",sadness,neutrality,0.387495
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194402.735_face.png",happiness,surprise,0.394572
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T003742.592_face.png",neutrality,happiness,0.259526
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193916.697_face.png",happiness,surprise,0.286338
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T001025.124_face.png",disgust,neutrality,0.345170
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003601.165_face.png",anger,surprise,0.444437
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194346.129_face.png",happiness,sadness,0.317745
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T183543.044_face.png",disgust,neutrality,0.297290
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T203435.213_face.png",fear,surprise,0.508132
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T003032.715_face.png",neutrality,sadness,0.241217
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193926.727_face.png",happiness,neutrality,0.287648
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193536.140_face.png",happiness,fear,0.440180
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T001249.835_face.png",disgust,happiness,0.253879
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T185351.112_face.png",surprise,happiness,0.246081
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T202855.771_face.png",surprise,neutrality,0.210162
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\22373617808_9abb45d59c_b_face.png",neutrality,sadness,0.379326
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images (15)_face.png",happiness,fear,0.361466
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195158.652_face.png",sadness,disgust,0.232611
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194604.006_face.png",happiness,neutrality,0.385502
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T000352.087_face.png",disgust,sadness,0.352290
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203350.036_face.png",surprise,happiness,0.207285
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\6847891151_578a991e75_w_face.png",neutrality,sadness,0.401625
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231432.438_face.png",disgust,surprise,0.325490
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231235.465_face.png",disgust,neutrality,0.254015
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002019.840_face.png",neutrality,surprise,0.366121
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200519.030_face.png",sadness,anger,0.225328
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004151.684_face.png",anger,fear,0.230322
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T203327.581_face.png",fear,surprise,0.533595
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193909.786_face.png",happiness,sadness,0.221563
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T184305.366_face.png",fear,anger,0.208967
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\2Q__ (8)_face.png",happiness,neutrality,0.274125
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T000355.129_face.png",neutrality,disgust,0.258404
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T200609.165_face.png",happiness,neutrality,0.378616
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T002939.181_face.png",happiness,neutrality,0.237292
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192013.016_face.png",happiness,sadness,0.424436
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002219.180_face.png",neutrality,disgust,0.354055
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T192121.828_face.png",surprise,fear,0.488395
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004421.296_face.png",anger,neutrality,0.289013
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T000154.107_face.png",disgust,sadness,0.357642
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200537.377_face.png",sadness,surprise,0.303207
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004428.804_face.png",anger,sadness,0.265360
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T185645.252_face.png",fear,surprise,0.279412
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004522.617_face.png",anger,neutrality,0.242994
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T182507.865_face.png",neutrality,sadness,0.281302
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T184327.805_face.png",neutrality,disgust,0.255274
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T201805.197_face.png",sadness,happiness,0.275792
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194432.573_face.png",happiness,fear,0.189357
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T190336.934_face.png",fear,sadness,0.207586
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005637.302_face.png",anger,disgust,0.249688
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200026.001_face.png",sadness,happiness,0.259561
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T182549.937_face.png",neutrality,sadness,0.379690
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T190351.341_face.png",fear,neutrality,0.201441
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005449.134_face.png",anger,happiness,0.255032
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200037.539_face.png",sadness,fear,0.398920
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003648.083_face.png",anger,happiness,0.232286
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images (5)_face.png",disgust,neutrality,0.197856
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200157.754_face.png",sadness,neutrality,0.282500
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T183312.676_face.png",happiness,sadness,0.253286
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193836.356_face.png",happiness,surprise,0.441451
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004022.854_face.png",anger,surprise,0.404667
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T181623.592_face.png",anger,happiness,0.321499
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T190149.252_face.png",fear,surprise,0.553607
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003741.214_face.png",anger,sadness,0.339155
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004428.080_face.png",anger,neutrality,0.250435
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005638.069_face.png",anger,surprise,0.465892
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003430.665_face.png",anger,happiness,0.220209
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195835.197_face.png",sadness,neutrality,0.395072
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195844.705_face.png",sadness,anger,0.241090
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T000416.684_face.png",happiness,neutrality,0.371214
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\9k_ (5)_face.png",fear,surprise,0.554310
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T001304.913_face.png",disgust,fear,0.212410
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004445.396_face.png",anger,neutrality,0.281503
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T001321.158_face.png",disgust,surprise,0.523204
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T190341.730_face.png",fear,neutrality,0.209391
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003426.416_face.png",anger,sadness,0.178028
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002956.838_face.png",neutrality,sadness,0.346685
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195014.839_face.png",sadness,neutrality,0.333102
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004050.742_face.png",anger,surprise,0.183800
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200442.791_face.png",sadness,neutrality,0.243600
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T183637.600_face.png",anger,neutrality,0.308935
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\422971466_0eceb85655_b_face.png",neutrality,sadness,0.406393
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\8640373691_78da29364a_b_face.png",anger,sadness,0.284896
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T004452.516_face.png",surprise,happiness,0.194867
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T201827.663_face.png",sadness,happiness,0.273498
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195203.157_face.png",sadness,happiness,0.182800
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\7438717720_e57bd915f6_b_face.png",happiness,neutrality,0.311429
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\2Q__ (6)_face.png",disgust,neutrality,0.251867
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003550.880_face.png",anger,sadness,0.324908
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231224.575_face.png",disgust,neutrality,0.252493
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T182545.270_face.png",sadness,neutrality,0.381589
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192334.901_face.png",happiness,sadness,0.312573
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T001959.683_face.png",fear,neutrality,0.231368
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200115.775_face.png",sadness,neutrality,0.310112
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T005815.417_face.png",happiness,neutrality,0.244981
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193452.398_face.png",happiness,surprise,0.340000
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193957.709_face.png",happiness,surprise,0.409459
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T001134.346_face.png",disgust,happiness,0.286959
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003438.336_face.png",anger,happiness,0.273032
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T190213.858_face.png",fear,surprise,0.540748
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200650.859_face.png",sadness,surprise,0.573528
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003654.716_face.png",anger,happiness,0.286573
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-05T231416.222_face.png",happiness,neutrality,0.343350
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T004712.277_face.png",neutrality,sadness,0.464478
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200522.849_face.png",sadness,happiness,0.199124
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194440.630_face.png",happiness,neutrality,0.403957
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231227.140_face.png",disgust,sadness,0.419504
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004137.246_face.png",anger,fear,0.267674
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T195953.092_face.png",anger,fear,0.224560
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003047.702_face.png",anger,disgust,0.246475
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T001025.571_face.png",happiness,neutrality,0.262981
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images (92)_face.png",fear,happiness,0.248981
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002922.145_face.png",neutrality,disgust,0.305710
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193848.088_face.png",happiness,sadness,0.281678
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194434.270_face.png",happiness,neutrality,0.253231
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231252.820_face.png",disgust,sadness,0.244129
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images (92)_face.png",sadness,neutrality,0.220368
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T003054.898_face.png",happiness,sadness,0.240692
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-05T231404.305_face.png",anger,happiness,0.219916
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\Z (1)_face.png",fear,surprise,0.571058
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194549.009_face.png",happiness,sadness,0.300160
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003717.793_face.png",anger,happiness,0.226125
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T002046.703_face.png",happiness,fear,0.173602
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231245.004_face.png",disgust,happiness,0.307975
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194609.641_face.png",happiness,sadness,0.279188
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195250.206_face.png",sadness,fear,0.215535
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193406.948_face.png",happiness,neutrality,0.261981
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231245.243_face.png",disgust,neutrality,0.268833
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T004623.370_face.png",neutrality,sadness,0.220174
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T203818.497_face.png",happiness,neutrality,0.272433
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T201649.759_face.png",happiness,neutrality,0.359937
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T001006.119_face.png",disgust,anger,0.368473
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T200542.175_face.png",happiness,neutrality,0.315383
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192015.627_face.png",happiness,sadness,0.201578
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004058.417_face.png",anger,surprise,0.287635
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T201712.244_face.png",happiness,neutrality,0.277150
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231231.208_face.png",disgust,surprise,0.230517
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T182542.602_face.png",neutrality,sadness,0.202925
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T001034.980_face.png",disgust,neutrality,0.508354
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T001003.992_face.png",disgust,surprise,0.221896
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T003710.237_face.png",sadness,disgust,0.355237
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T182600.992_face.png",sadness,neutrality,0.316744
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T194947.210_face.png",sadness,neutrality,0.287945
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003549.143_face.png",anger,happiness,0.310981
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T190125.270_face.png",fear,happiness,0.242864
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193406.150_face.png",happiness,sadness,0.177317
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195217.645_face.png",sadness,neutrality,0.268352
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004140.322_face.png",anger,happiness,0.194252
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T185844.478_face.png",fear,surprise,0.288402
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images (66)_face.png",disgust,neutrality,0.259879
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T185720.884_face.png",fear,anger,0.217136
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200041.301_face.png",sadness,neutrality,0.251637
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-05T231409.606_face.png",happiness,neutrality,0.332012
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200705.453_face.png",sadness,disgust,0.239073
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T004427.735_face.png",fear,surprise,0.429187
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T184221.063_face.png",fear,anger,0.212992
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T183138.696_face.png",happiness,anger,0.241290
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194523.112_face.png",happiness,neutrality,0.199531
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images (99)_face.png",sadness,anger,0.230702
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003657.394_face.png",anger,sadness,0.335970
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images (3)_face.png",neutrality,happiness,0.233311
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T184343.856_face.png",fear,neutrality,0.287609
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195224.882_face.png",sadness,happiness,0.194105
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192117.793_face.png",happiness,fear,0.190127
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003713.877_face.png",anger,sadness,0.223117
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images (47)_face.png",anger,happiness,0.279005
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002909.888_face.png",neutrality,sadness,0.264408
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images (85)_face.png",anger,surprise,0.189687
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T001214.451_face.png",disgust,neutrality,0.329972
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T000147.152_face.png",disgust,neutrality,0.282898
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T004433.150_face.png",sadness,neutrality,0.269304
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T182513.332_face.png",anger,sadness,0.267642
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\photo-1527631120902-378417754324 (1)_face.png",anger,neutrality,0.261776
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T004707.855_face.png",sadness,disgust,0.230424
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T004425.616_face.png",neutrality,sadness,0.367794
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005519.454_face.png",anger,neutrality,0.385436
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004051.798_face.png",anger,surprise,0.285176
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004024.497_face.png",anger,neutrality,0.465807
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images (52)_face.png",fear,surprise,0.498177
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192219.268_face.png",happiness,sadness,0.280904
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003755.339_face.png",anger,happiness,0.314530
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-05T231443.675_face.png",anger,neutrality,0.325808
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002826.617_face.png",neutrality,sadness,0.233143
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T001245.051_face.png",disgust,happiness,0.247536
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T202911.605_face.png",surprise,fear,0.317808
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203347.215_face.png",surprise,happiness,0.208387
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T201724.561_face.png",anger,neutrality,0.246903
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T201648.420_face.png",sadness,neutrality,0.262036
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003602.014_face.png",anger,fear,0.194022
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193347.194_face.png",happiness,disgust,0.294063
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003550.021_face.png",anger,happiness,0.266931
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193412.069_face.png",happiness,sadness,0.233654
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200649.143_face.png",sadness,neutrality,0.273015
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T000210.575_face.png",disgust,anger,0.324904
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T190349.157_face.png",fear,surprise,0.456574
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194327.444_face.png",happiness,sadness,0.302788
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T190351.606_face.png",fear,sadness,0.258675
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\2Q__ (4)_face.png",disgust,neutrality,0.372023
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images (98)_face.png",anger,neutrality,0.319427
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T195247.982_face.png",fear,surprise,0.490736
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192229.338_face.png",happiness,sadness,0.317350
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200527.989_face.png",sadness,happiness,0.289575
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203011.292_face.png",surprise,happiness,0.244297
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005642.003_face.png",anger,happiness,0.254345
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T001231.708_face.png",anger,sadness,0.191522
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002914.637_face.png",neutrality,happiness,0.425423
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images (82)_face.png",sadness,neutrality,0.283625
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200037.972_face.png",sadness,happiness,0.283589
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T183642.623_face.png",sadness,neutrality,0.418398
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002821.026_face.png",neutrality,disgust,0.383663
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T201552.917_face.png",sadness,neutrality,0.439164
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T202937.599_face.png",fear,surprise,0.443110
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\48323449351_3eaab4c480_n_face.png",neutrality,sadness,0.417498
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T001008.819_face.png",disgust,happiness,0.215830
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192033.234_face.png",happiness,neutrality,0.299531
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T202513.089_face.png",fear,surprise,0.547884
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195806.315_face.png",sadness,neutrality,0.242994
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004116.610_face.png",anger,sadness,0.298416
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194405.335_face.png",happiness,neutrality,0.281950
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T000302.208_face.png",happiness,surprise,0.184338
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003619.358_face.png",anger,disgust,0.367166
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images (46)_face.png",fear,surprise,0.446103
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195839.418_face.png",sadness,neutrality,0.308847
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T185516.038_face.png",fear,anger,0.204511
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004739.991_face.png",anger,neutrality,0.310500
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193213.905_face.png",happiness,disgust,0.249694
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003510.785_face.png",anger,fear,0.219655
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004738.914_face.png",anger,happiness,0.306842
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T182605.418_face.png",happiness,neutrality,0.308598
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003631.677_face.png",anger,sadness,0.176828
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images (31)_face.png",fear,sadness,0.398438
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231226.415_face.png",disgust,neutrality,0.198180
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images (80)_face.png",happiness,sadness,0.378212
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203331.676_face.png",surprise,fear,0.423637
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T193217.442_face.png",sadness,neutrality,0.481168
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003645.727_face.png",anger,neutrality,0.324783
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194001.553_face.png",happiness,surprise,0.169015
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194308.473_face.png",happiness,neutrality,0.169593
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\45251146325_60c3635910_n_face.png",happiness,sadness,0.295426
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T193611.653_face.png",neutrality,sadness,0.317558
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203843.862_face.png",surprise,anger,0.222559
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231228.291_face.png",disgust,sadness,0.296215
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images (55)_face.png",happiness,neutrality,0.287017
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004450.521_face.png",anger,sadness,0.370611
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T182751.250_face.png",anger,sadness,0.269707
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T181858.804_face.png",disgust,happiness,0.248456
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T202901.714_face.png",anger,sadness,0.318513
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194518.713_face.png",happiness,neutrality,0.249169
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T004611.245_face.png",happiness,neutrality,0.308587
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images (69)_face.png",anger,sadness,0.309901
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203348.980_face.png",surprise,neutrality,0.228357
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\8640374313_1798891b05_n_face.png",happiness,neutrality,0.221734
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T010009.090_face.png",anger,happiness,0.202444
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T182537.528_face.png",happiness,sadness,0.229917
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T004638.918_face.png",happiness,sadness,0.246965
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images (7)_face.png",disgust,sadness,0.302244
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T184356.865_face.png",fear,anger,0.324002
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T001333.228_face.png",disgust,surprise,0.367171
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images (55)_face.png",anger,sadness,0.215437
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194403.379_face.png",happiness,surprise,0.600273
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005546.577_face.png",anger,happiness,0.221234
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images (23)_face.png",anger,sadness,0.283974
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T181706.400_face.png",neutrality,sadness,0.324281
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T190127.785_face.png",neutrality,happiness,0.228075
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images (22)_face.png",fear,surprise,0.348446
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004720.711_face.png",anger,sadness,0.333574
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005447.599_face.png",anger,sadness,0.231506
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T004644.740_face.png",happiness,neutrality,0.259009
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T190140.534_face.png",fear,surprise,0.471031
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T000143.297_face.png",disgust,sadness,0.280327
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images (11)_face.png",fear,surprise,0.417754
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T184543.064_face.png",surprise,fear,0.393932
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T000532.711_face.png",disgust,happiness,0.219350
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T184423.325_face.png",anger,neutrality,0.311356
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\364960741_9b492e3b9e_b_face.png",sadness,neutrality,0.349195
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192028.395_face.png",happiness,surprise,0.561662
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images (100)_face.png",sadness,neutrality,0.318366
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194348.048_face.png",happiness,anger,0.304203
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T000140.861_face.png",disgust,happiness,0.222750
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T004649.436_face.png",happiness,sadness,0.362650
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004105.719_face.png",anger,happiness,0.189990
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193639.285_face.png",happiness,sadness,0.258422
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004728.732_face.png",anger,neutrality,0.297985
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\1379351899_7cfa2b0dc4_b_face.png",anger,neutrality,0.293767
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005753.938_face.png",anger,surprise,0.315444
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231334.932_face.png",disgust,neutrality,0.265706
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194244.668_face.png",happiness,neutrality,0.272154
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193954.260_face.png",happiness,sadness,0.304387
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T201736.492_face.png",sadness,neutrality,0.271468
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003505.662_face.png",anger,surprise,0.264029
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005641.131_face.png",anger,happiness,0.278123
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195011.335_face.png",sadness,neutrality,0.279971
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004121.323_face.png",anger,happiness,0.226625
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-05T231301.293_face.png",fear,surprise,0.497829
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194553.994_face.png",happiness,sadness,0.265327
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203715.693_face.png",surprise,happiness,0.242235
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T203658.066_face.png",fear,surprise,0.404783
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images (24)_face.png",disgust,sadness,0.323179
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192309.308_face.png",happiness,neutrality,0.238977
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004029.752_face.png",anger,fear,0.477971
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T184614.556_face.png",happiness,sadness,0.199683
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T183510.392_face.png",disgust,sadness,0.273926
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images (72)_face.png",fear,surprise,0.468935
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231310.264_face.png",disgust,happiness,0.205483
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200502.993_face.png",sadness,neutrality,0.255163
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004000.475_face.png",anger,surprise,0.421830
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T202620.857_face.png",happiness,surprise,0.325040
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T181826.755_face.png",happiness,neutrality,0.219535
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T001000.423_face.png",disgust,neutrality,0.292468
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200638.166_face.png",sadness,happiness,0.258938
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004134.729_face.png",anger,sadness,0.305421
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T190242.181_face.png",fear,surprise,0.591480
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231436.172_face.png",disgust,surprise,0.408491
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T181657.921_face.png",anger,neutrality,0.266159
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231253.028_face.png",disgust,surprise,0.394610
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T004516.730_face.png",neutrality,sadness,0.263523
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images (16)_face.png",anger,sadness,0.271190
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192140.539_face.png",happiness,neutrality,0.389294
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003605.320_face.png",anger,sadness,0.221983
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T201700.175_face.png",sadness,disgust,0.210588
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\photo-1595399870840-535e92b9e88a_face.png",happiness,neutrality,0.384942
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003732.155_face.png",anger,surprise,0.374553
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004143.773_face.png",anger,surprise,0.418519
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images (77)_face.png",fear,surprise,0.515788
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images (36)_face.png",sadness,fear,0.299000
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T184252.510_face.png",fear,happiness,0.228253
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T201606.310_face.png",sadness,neutrality,0.305861
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003511.637_face.png",anger,happiness,0.380365
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T202534.234_face.png",surprise,happiness,0.328572
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002804.331_face.png",neutrality,happiness,0.190133
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T203920.837_face.png",fear,surprise,0.625430
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002003.465_face.png",neutrality,sadness,0.400924
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002919.853_face.png",neutrality,happiness,0.281209
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002129.031_face.png",neutrality,sadness,0.360294
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004648.686_face.png",anger,neutrality,0.215999
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002804.752_face.png",neutrality,surprise,0.244560
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193846.907_face.png",happiness,surprise,0.622180
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images (56)_face.png",fear,surprise,0.403431
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T181649.875_face.png",anger,neutrality,0.327952
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004112.395_face.png",anger,surprise,0.239348
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images (71)_face.png",anger,happiness,0.227441
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\7738857614_abd8be42ff_n_face.png",neutrality,sadness,0.267081
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\2Q__ (11)_face.png",happiness,surprise,0.234694
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images (68)_face.png",neutrality,surprise,0.238995
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T000131.373_face.png",disgust,sadness,0.317811
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T185821.088_face.png",fear,surprise,0.561230
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231332.363_face.png",disgust,neutrality,0.262001
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192207.433_face.png",happiness,neutrality,0.224521
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192139.853_face.png",happiness,sadness,0.375147
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T002114.703_face.png",sadness,neutrality,0.312103
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194007.417_face.png",happiness,sadness,0.300162
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005517.508_face.png",anger,surprise,0.199632
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T201628.606_face.png",sadness,neutrality,0.374716
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T203335.677_face.png",fear,surprise,0.181058
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203407.220_face.png",surprise,happiness,0.214146
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T005817.392_face.png",neutrality,happiness,0.276600
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T203007.351_face.png",fear,surprise,0.582054
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T202942.837_face.png",fear,surprise,0.332176
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203343.828_face.png",surprise,fear,0.519761
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T001011.022_face.png",disgust,happiness,0.248991
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195143.065_face.png",sadness,neutrality,0.263437
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005909.902_face.png",anger,neutrality,0.392209
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T000521.833_face.png",happiness,neutrality,0.319045
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T005607.496_face.png",anger,happiness,0.237477
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004027.887_face.png",anger,neutrality,0.288423
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images (83)_face.png",happiness,neutrality,0.284363
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003617.193_face.png",anger,sadness,0.253928
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200035.781_face.png",sadness,neutrality,0.262451
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T003712.920_face.png",anger,sadness,0.362082
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T185853.472_face.png",fear,sadness,0.408320
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004416.601_face.png",anger,neutrality,0.231877
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T003658.316_face.png",fear,surprise,0.374683
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231312.564_face.png",disgust,surprise,0.220602
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203420.822_face.png",surprise,fear,0.303149
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002907.588_face.png",neutrality,fear,0.186344
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T203918.720_face.png",fear,surprise,0.455225
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-05T231431.901_face.png",fear,sadness,0.382751
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004013.670_face.png",anger,surprise,0.290930
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images (54)_face.png",disgust,happiness,0.225707
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images - 2020-11-06T004056.667_face.png",anger,surprise,0.274765
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194605.261_face.png",happiness,neutrality,0.335132
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images - 2020-11-06T184640.575_face.png",fear,surprise,0.217794
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T000307.581_face.png",disgust,sadness,0.270075
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T002417.276_face.png",neutrality,happiness,0.190999
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\surprise\images - 2020-11-06T203927.322_face.png",surprise,fear,0.356296
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193836.878_face.png",happiness,neutrality,0.251603
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\30313832521_d63b8e0dcb_b_face.png",anger,sadness,0.346838
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T002427.728_face.png",sadness,happiness,0.205738
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\Z (4)_face.png",fear,sadness,0.272137
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-05T231409.811_face.png",happiness,surprise,0.221819
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\fear\images (50)_face.png",fear,surprise,0.533175
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T193618.174_face.png",happiness,disgust,0.250250
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T195844.249_face.png",sadness,happiness,0.223091
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-05T231325.676_face.png",disgust,happiness,0.314899
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192043.558_face.png",happiness,sadness,0.225789
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images - 2020-11-06T185538.143_face.png",neutrality,surprise,0.211160
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T194503.244_face.png",happiness,neutrality,0.226454
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\sadness\images - 2020-11-06T200529.012_face.png",sadness,happiness,0.248705
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\neutrality\images (55)_face.png",neutrality,happiness,0.301012
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\anger\images (63)_face.png",anger,neutrality,0.256571
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\disgust\images - 2020-11-06T001050.713_face.png",disgust,sadness,0.193427
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\138427101_9bb414b109_b_face.png",happiness,neutrality,0.332742
+"C:\Users\ascom11\Downloads\EmoSense-Facial-Emotion-Recognition-main\EmoSense-Facial-Emotion-Recognition-main\data\happiness\images - 2020-11-06T192011.245_face.png",happiness,anger,0.412913
