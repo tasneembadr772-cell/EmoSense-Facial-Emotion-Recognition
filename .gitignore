@@ -233,3 +233,6 @@ __pycache__/
 venv/
 # Large models are shared via Drive
 models/*resnet50v2*.keras
+# Local training logs and backups
+train_*_log.txt
+*.bak
