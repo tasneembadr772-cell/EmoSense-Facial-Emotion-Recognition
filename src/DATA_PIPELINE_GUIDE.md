@@ -51,20 +51,42 @@ Use this mapping consistently across training, evaluation, and inference.
 ```python
 from src.data_pipeline import split_dataset
 
+# Original split (default)
 splits = split_dataset()
+
+# Clean split (recommended for new training and evaluation)
+splits = split_dataset(clean=True)
 
 train_paths, train_labels = splits["train"]
 val_paths, val_labels = splits["validation"]
 test_paths, test_labels = splits["test"]
 ```
 
-The current split contains:
-
-- Training: 3,744 images
-- Validation: 803 images
-- Test: 803 images
+| Split | `split_dataset()` | `split_dataset(clean=True)` |
+|---|---:|---:|
+| Training | 3,744 | 3,532 |
+| Validation | 803 | 757 |
+| Test | 803 | 758 |
+| Total | 5,350 | 5,047 |
 
 The splits use stratified sampling to preserve approximate class proportions. The random seed makes the split reproducible as long as the dataset contents and ordering remain unchanged.
+
+### Clean split
+
+An audit found exact duplicate images, and images that appear under different labels (mostly happiness vs surprise). With the original split, 75 test images also appear in the training or validation set.
+
+`split_dataset(clean=True)` excludes the files listed in `reports/excluded_images.csv` (303 files: 214 duplicate copies and 89 files with conflicting labels), leaving 5,047 images. No image files are deleted or moved.
+
+To regenerate the exclusion list and verify the result:
+
+```bash
+python -m src.build_clean_list
+python check_splits.py --clean
+```
+
+The default is still the original split, so existing scripts and results are unchanged. Results from the two splits are not directly comparable, because the test sets differ. A model trained on the original split has seen images that are in the clean test set.
+
+The audit detects exact duplicates only. Near-duplicates, such as frames from the same video, are not detected.
 
 ## 6. Creating TensorFlow Batches
 
